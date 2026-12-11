@@ -426,3 +426,8 @@ h3 { font-size: 1.15rem; font-weight: 700; }
   .site-footer .shell { flex-direction: column; align-items: flex-start; }
   .floating-card { display: none; }
 }
+
+/* Trava o scroll do documento com o menu mobile aberto */
+html.menu-open,
+html.menu-open body { overflow: hidden; }
+

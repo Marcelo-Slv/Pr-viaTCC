@@ -10,7 +10,7 @@ import { RouterLink } from '@angular/router';
         <img src="img/LugaresEspeciais.avif" alt="Lugar especial" />
         <div class="overlay"></div>
         <div class="copy">
-          <span class="badge" style="background: rgba(255,255,255,.16); color: #fff">Protótipo · Cliente</span>
+          <span class="badge" style="background: rgba(255,255,255,.16); color: #fff">Demonstração · Cliente</span>
           <h2 class="mt-2">Sem pressa. A gente ajuda você a voltar.</h2>
           <p>Informe seu e-mail cadastrado e enviaremos as instruções de redefinição.</p>
         </div>
@@ -42,7 +42,7 @@ import { RouterLink } from '@angular/router';
 
           <p class="auth-foot"><a routerLink="/app/login">← Voltar para o login</a></p>
           <p class="center small mt-2">
-            <a routerLink="/prototipo" style="color: var(--muted); text-decoration: none">Voltar ao protótipo</a>
+            <a routerLink="/prototipo" style="color: var(--muted); text-decoration: none">Voltar às telas</a>
           </p>
         </div>
       </main>

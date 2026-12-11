@@ -15,7 +15,7 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
         }
 
         <div class="sep"></div>
-        <a class="back" routerLink="/prototipo">← Voltar ao protótipo</a>
+        <a class="back" routerLink="/prototipo">← Voltar às telas</a>
       </aside>
 
       <main class="dash-main">

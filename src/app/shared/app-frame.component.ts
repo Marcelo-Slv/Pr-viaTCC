@@ -7,8 +7,8 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
   template: `
     <div class="phone-page">
       <div class="phone-bar">
-        <a routerLink="/prototipo">← Voltar ao protótipo</a>
-        <span class="badge">Protótipo · Cliente</span>
+        <a routerLink="/prototipo">← Voltar às telas</a>
+        <span class="badge">Demonstração · Cliente</span>
       </div>
 
       <div class="phone">

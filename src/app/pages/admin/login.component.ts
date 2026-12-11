@@ -10,7 +10,7 @@ import { Router, RouterLink } from '@angular/router';
         <img src="img/PrincipalLogin.avif" alt="Administração" />
         <div class="overlay"></div>
         <div class="copy">
-          <span class="badge" style="background: rgba(255,255,255,.16); color: #fff">Protótipo · Administração</span>
+          <span class="badge" style="background: rgba(255,255,255,.16); color: #fff">Demonstração · Administração</span>
           <h2 class="mt-2">Cuidar da plataforma é cuidar das pessoas.</h2>
           <p>Aprove lojas, modere avaliações, verifique denúncias e atenda reclamações.</p>
         </div>
@@ -35,9 +35,9 @@ import { Router, RouterLink } from '@angular/router';
             <button class="btn btn-primary btn-block" type="submit">Entrar no painel</button>
           </form>
 
-          <div class="note mt-3">Protótipo: qualquer e-mail e senha entram. Nada é enviado.</div>
+          <div class="note mt-3">Demonstração: qualquer e-mail e senha entram. Nada é enviado.</div>
           <p class="center small mt-2">
-            <a routerLink="/prototipo" style="color: var(--muted); text-decoration: none">← Voltar ao protótipo</a>
+            <a routerLink="/prototipo" style="color: var(--muted); text-decoration: none">← Voltar às telas</a>
           </p>
         </div>
       </main>

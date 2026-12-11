@@ -55,7 +55,7 @@ import { AppFrameComponent } from '../../shared/app-frame.component';
       </div>
 
       <a class="btn btn-ghost btn-block mt-3" routerLink="/app/login">Sair da conta</a>
-      <p class="small muted center mt-2">OffFood · protótipo visual</p>
+      <p class="small muted center mt-2">OffFood · demonstração</p>
     </app-frame>
   `,
 })

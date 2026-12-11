@@ -15,11 +15,11 @@ import { TELAS, totalTelas } from '../../core/data';
 
         <div class="row between wrap mt-3">
           <div class="section-head" style="margin-bottom: 0">
-            <span class="eyebrow">Protótipo navegável</span>
+            <span class="eyebrow">Demonstração navegável</span>
             <h1 style="font-size: clamp(2rem, 4vw, 3rem)">Todas as telas do OffFood</h1>
             <p class="lead">
               {{ totalTelas }} telas cobrindo as jornadas de cliente, estabelecimento e
-              administração. É um protótipo visual: os dados são de exemplo e nada é enviado a um
+              administração. É uma demonstração visual: os dados são de exemplo e nada é enviado a um
               servidor.
             </p>
           </div>
@@ -30,9 +30,9 @@ import { TELAS, totalTelas } from '../../core/data';
         </div>
 
         <div class="note mt-3">
-          <strong>Como navegar:</strong> escolha um perfil abaixo. Dentro do protótipo, use o menu
+          <strong>Como navegar:</strong> escolha um perfil abaixo. Dentro do app, use o menu
           inferior (cliente) ou a barra lateral (loja e admin) para circular entre as telas. O botão
-          “Voltar ao protótipo” retorna para esta página.
+          “Voltar às telas” retorna para esta página.
         </div>
 
         <div class="grid grid-3 mt-4" style="align-items: start">
@@ -62,7 +62,7 @@ import { TELAS, totalTelas } from '../../core/data';
       <div class="shell">
         <div>
           <a class="brand" routerLink="/">Off<span>Food</span></a>
-          <p class="mt-1">Protótipo visual · sem autenticação ou coleta de dados</p>
+          <p class="mt-1">Demonstração · dados de exemplo, sem coleta</p>
         </div>
         <a class="btn btn-soft btn-sm" routerLink="/">Voltar à apresentação</a>
       </div>

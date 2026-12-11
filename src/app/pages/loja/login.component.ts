@@ -10,7 +10,7 @@ import { Router, RouterLink } from '@angular/router';
         <img src="img/LugaresEspeciais.avif" alt="Estabelecimento" />
         <div class="overlay"></div>
         <div class="copy">
-          <span class="badge" style="background: rgba(255,255,255,.16); color: #fff">Protótipo · Estabelecimento</span>
+          <span class="badge" style="background: rgba(255,255,255,.16); color: #fff">Demonstração · Estabelecimento</span>
           <h2 class="mt-2">Sua sobra vira oportunidade.</h2>
           <p>Publique excedentes, reduza perdas e atraia novos clientes para a sua loja.</p>
         </div>
@@ -40,9 +40,9 @@ import { Router, RouterLink } from '@angular/router';
           </form>
 
           <p class="auth-foot">Ainda não cadastrou a loja? <a routerLink="/loja/cadastro">Cadastrar estabelecimento</a></p>
-          <div class="note mt-3">Protótipo: qualquer CNPJ e senha entram. Nada é enviado.</div>
+          <div class="note mt-3">Demonstração: qualquer CNPJ e senha entram. Nada é enviado.</div>
           <p class="center small mt-2">
-            <a routerLink="/prototipo" style="color: var(--muted); text-decoration: none">← Voltar ao protótipo</a>
+            <a routerLink="/prototipo" style="color: var(--muted); text-decoration: none">← Voltar às telas</a>
           </p>
         </div>
       </main>

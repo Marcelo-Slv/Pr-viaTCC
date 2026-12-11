@@ -10,7 +10,7 @@ import { Router, RouterLink } from '@angular/router';
         <img src="img/PrincipalLogin.avif" alt="Comida saudável" />
         <div class="overlay"></div>
         <div class="copy">
-          <span class="badge" style="background: rgba(255,255,255,.16); color: #fff">Protótipo · Cliente</span>
+          <span class="badge" style="background: rgba(255,255,255,.16); color: #fff">Demonstração · Cliente</span>
           <h2 class="mt-2">Comida boa transforma qualquer momento.</h2>
           <p>Descubra ofertas perto de você, pague menos e ajude a reduzir o desperdício.</p>
         </div>
@@ -43,9 +43,9 @@ import { Router, RouterLink } from '@angular/router';
 
           <p class="auth-foot">Ainda não tem conta? <a routerLink="/app/cadastro">Criar conta</a></p>
 
-          <div class="note mt-3">Protótipo: qualquer e-mail e senha entram. Nada é enviado a um servidor.</div>
+          <div class="note mt-3">Demonstração: qualquer e-mail e senha entram. Nada é enviado a um servidor.</div>
           <p class="center small mt-2">
-            <a routerLink="/prototipo" style="color: var(--muted); text-decoration: none">← Voltar ao protótipo</a>
+            <a routerLink="/prototipo" style="color: var(--muted); text-decoration: none">← Voltar às telas</a>
           </p>
         </div>
       </main>
