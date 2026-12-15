@@ -26,11 +26,11 @@ import { Router, RouterLink } from '@angular/router';
           <form (submit)="entrar($event)">
             <div class="field">
               <label for="email">E-mail</label>
-              <input id="email" type="email" placeholder="seuemail@exemplo.com" required />
+              <input id="email" type="email" placeholder="seuemail@exemplo.com" value="ana@exemplo.com" required />
             </div>
             <div class="field">
               <label for="senha">Senha</label>
-              <input id="senha" type="password" placeholder="••••••••" required />
+              <input id="senha" type="password" placeholder="••••••••" value="demo1234" required />
             </div>
 
             <div class="row between mb-3">

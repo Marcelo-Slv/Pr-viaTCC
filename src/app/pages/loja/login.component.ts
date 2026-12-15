@@ -26,15 +26,14 @@ import { Router, RouterLink } from '@angular/router';
           <form (submit)="entrar($event)">
             <div class="field">
               <label for="cnpj">CNPJ</label>
-              <input id="cnpj" type="text" placeholder="00.000.000/0000-00" required />
+              <input id="cnpj" type="text" placeholder="00.000.000/0000-00" value="12.345.678/0001-00" required />
             </div>
             <div class="field">
               <label for="senha">Senha</label>
-              <input id="senha" type="password" placeholder="••••••••" required />
+              <input id="senha" type="password" placeholder="••••••••" value="demo1234" required />
             </div>
             <div class="row between mb-3">
               <label class="check"><input type="checkbox" /> Lembrar de mim</label>
-              <a routerLink="/app/recuperar" class="small" style="color: var(--orange); font-weight: 700; text-decoration: none">Esqueci a senha</a>
             </div>
             <button class="btn btn-primary btn-block" type="submit">Entrar no painel</button>
           </form>

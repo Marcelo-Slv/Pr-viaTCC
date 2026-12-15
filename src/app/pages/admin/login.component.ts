@@ -26,11 +26,11 @@ import { Router, RouterLink } from '@angular/router';
           <form (submit)="entrar($event)">
             <div class="field">
               <label for="email">E-mail</label>
-              <input id="email" type="email" placeholder="admin@offfood.com" required />
+              <input id="email" type="email" placeholder="admin@offfood.com" value="admin@offfood.com" required />
             </div>
             <div class="field">
               <label for="senha">Senha</label>
-              <input id="senha" type="password" placeholder="••••••••" required />
+              <input id="senha" type="password" placeholder="••••••••" value="demo1234" required />
             </div>
             <button class="btn btn-primary btn-block" type="submit">Entrar no painel</button>
           </form>
